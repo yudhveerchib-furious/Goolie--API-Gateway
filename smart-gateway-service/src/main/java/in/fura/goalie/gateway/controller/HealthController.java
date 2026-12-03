@@ -11,11 +11,9 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("/health")
 public class HealthController {
 
-
     private String serviceName;
 
     private String serviceDescription;
-
 
     public HealthController(@Value("${info.app.name}") String serviceName,
                             @Value("${info.app.description}")  String serviceDescription ) {
