@@ -43,6 +43,8 @@ public class AuthenticationService {
      public LoginResponse login(@Valid LoginRequest request) {
          System.out.println(passwordEncoder.encode("platform123"));
          System.out.println("========== LOGIN METHOD CALLED ==========");
+         System.out.println("NEW PASSWORD HASH: " +
+                 passwordEncoder.encode("platform123"));
          ManagementUser managementUser = managementUserRepo.findByUsername(request.getUsername())
                  .orElseThrow(()-> invalidCredentials());
          System.out.println("User found: " + managementUser.getUsername());
