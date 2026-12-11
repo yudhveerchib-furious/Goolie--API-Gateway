@@ -14,5 +14,4 @@ public class HealthResponse {
      private String serviceDescription;
 
      private String appStatus;
-
 }
